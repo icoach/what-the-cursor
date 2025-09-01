@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursor Agent Manager</title>
+  <style>
+    body { font-family: sans-serif; }
+    #agents-list { list-style-type: none; padding: 0; }
+    .agent { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+    .agent h3 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <h1>Cursor Agent Manager</h1>
+
+  <h2>Launch New Agent</h2>
+  <form id="launch-agent-form">
+    <input type="text" id="repo-url" placeholder="GitHub Repository URL" required>
+    <input type="text" id="prompt" placeholder="Task Prompt" required>
+    <button type="submit">Launch Agent</button>
+  </form>
+
+  <h2>Running Agents</h2>
+  <ul id="agents-list"></ul>
+
+  <script src="main.js"></script>
+</body>
+</html>
